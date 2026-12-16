@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>My DC Money</title>
+<meta name="claude:search" content="A simple travel budget app for the phone. You enter how much money you have, add each expense with a category, and see how much is left in total and how much you can spend per day. It looks like a digital piggy bank with a blue Christmas header showing the Washington D.C. skyline, snow, colored lights and red and white stripes.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="My DC Money">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#2453c9">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f5f7ff,#0d1430);--card:light-dark(#fff,#162044);--soft:light-dark(#e8eeff,#212c58);--ink:light-dark(#14213d,#eef2ff);--mut:light-dark(#5b6b8c,#a9b4d8);--red:#e0243f;--deep:light-dark(#1f4fbf,#8fb0ff);--blue:light-dark(#2f6fe0,#8fb0ff);--ok:light-dark(#13a37f,#5fe0b5);--line:light-dark(#d9e1f7,#2c3768)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Nunito,system-ui,-apple-system,sans-serif;font-weight:500;overflow-x:clip;-webkit-tap-highlight-color:transparent}
+h1,h2,.big,.amt,.today b{font-family:Fredoka,Nunito,sans-serif}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer;border:0;border-radius:999px;min-height:44px;padding:10px 18px;font-weight:800}
+input,select{font-size:16px;width:100%;min-height:50px;border:2px solid var(--line);background:var(--card);border-radius:16px;padding:10px 14px}
+input:focus{border-color:var(--red);outline:0}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.hide{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:relative;overflow:hidden;background:linear-gradient(160deg,#2a5ad6 0%,#1f47b3 55%,#183a94 100%);color:#fff;padding:calc(18px + env(safe-area-inset-top)) max(18px,env(safe-area-inset-right)) 46px max(18px,env(safe-area-inset-left));border-radius:0 0 34px 34px}
+header .wrap{position:relative}
+.sky{display:block;width:100%;max-width:520px;height:auto;margin:10px auto -14px;fill:none;stroke:#fff;stroke-width:1.4;stroke-linejoin:round;stroke-linecap:round;opacity:.45;pointer-events:none}
+.lights{position:absolute;left:0;right:0;top:env(safe-area-inset-top);height:26px;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%27120%27%20height%3D%2726%27%20viewBox%3D%270%200%20120%2026%27%3E%3Cpath%20d%3D%27M0%204%20Q15%2014%2030%204%20T60%204%20T90%204%20T120%204%27%20fill%3D%27none%27%20stroke%3D%27%230d2466%27%20stroke-width%3D%271.6%27/%3E%3Crect%20x%3D%2712.5%27%20y%3D%278%27%20width%3D%275%27%20height%3D%274%27%20rx%3D%271%27%20fill%3D%27%230d2466%27/%3E%3Cellipse%20cx%3D%2715%27%20cy%3D%2716.5%27%20rx%3D%274.6%27%20ry%3D%276.5%27%20fill%3D%27%23ff3b4e%27/%3E%3Cellipse%20cx%3D%2713.5%27%20cy%3D%2714.5%27%20rx%3D%271.3%27%20ry%3D%272%27%20fill%3D%27%23fff%27%20opacity%3D%27.6%27/%3E%3Crect%20x%3D%2742.5%27%20y%3D%278%27%20width%3D%275%27%20height%3D%274%27%20rx%3D%271%27%20fill%3D%27%230d2466%27/%3E%3Cellipse%20cx%3D%2745%27%20cy%3D%2716.5%27%20rx%3D%274.6%27%20ry%3D%276.5%27%20fill%3D%27%23ffd23f%27/%3E%3Cellipse%20cx%3D%2743.5%27%20cy%3D%2714.5%27%20rx%3D%271.3%27%20ry%3D%272%27%20fill%3D%27%23fff%27%20opacity%3D%27.6%27/%3E%3Crect%20x%3D%2772.5%27%20y%3D%278%27%20width%3D%275%27%20height%3D%274%27%20rx%3D%271%27%20fill%3D%27%230d2466%27/%3E%3Cellipse%20cx%3D%2775%27%20cy%3D%2716.5%27%20rx%3D%274.6%27%20ry%3D%276.5%27%20fill%3D%27%233ddc84%27/%3E%3Cellipse%20cx%3D%2773.5%27%20cy%3D%2714.5%27%20rx%3D%271.3%27%20ry%3D%272%27%20fill%3D%27%23fff%27%20opacity%3D%27.6%27/%3E%3Crect%20x%3D%27102.5%27%20y%3D%278%27%20width%3D%275%27%20height%3D%274%27%20rx%3D%271%27%20fill%3D%27%230d2466%27/%3E%3Cellipse%20cx%3D%27105%27%20cy%3D%2716.5%27%20rx%3D%274.6%27%20ry%3D%276.5%27%20fill%3D%27%23ffffff%27/%3E%3Cellipse%20cx%3D%27103.5%27%20cy%3D%2714.5%27%20rx%3D%271.3%27%20ry%3D%272%27%20fill%3D%27%23fff%27%20opacity%3D%27.6%27/%3E%3C/svg%3E") repeat-x;pointer-events:none}
+.lights::after{content:"";position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%27120%27%20height%3D%2726%27%20viewBox%3D%270%200%20120%2026%27%3E%3Cpath%20d%3D%27M0%204%20Q15%2014%2030%204%20T60%204%20T90%204%20T120%204%27%20fill%3D%27none%27%20stroke%3D%27%230d2466%27%20stroke-width%3D%271.6%27/%3E%3Crect%20x%3D%2712.5%27%20y%3D%278%27%20width%3D%275%27%20height%3D%274%27%20rx%3D%271%27%20fill%3D%27%230d2466%27/%3E%3Cellipse%20cx%3D%2715%27%20cy%3D%2716.5%27%20rx%3D%274.6%27%20ry%3D%276.5%27%20fill%3D%27%23ffd23f%27/%3E%3Cellipse%20cx%3D%2713.5%27%20cy%3D%2714.5%27%20rx%3D%271.3%27%20ry%3D%272%27%20fill%3D%27%23fff%27%20opacity%3D%27.6%27/%3E%3Crect%20x%3D%2742.5%27%20y%3D%278%27%20width%3D%275%27%20height%3D%274%27%20rx%3D%271%27%20fill%3D%27%230d2466%27/%3E%3Cellipse%20cx%3D%2745%27%20cy%3D%2716.5%27%20rx%3D%274.6%27%20ry%3D%276.5%27%20fill%3D%27%233ddc84%27/%3E%3Cellipse%20cx%3D%2743.5%27%20cy%3D%2714.5%27%20rx%3D%271.3%27%20ry%3D%272%27%20fill%3D%27%23fff%27%20opacity%3D%27.6%27/%3E%3Crect%20x%3D%2772.5%27%20y%3D%278%27%20width%3D%275%27%20height%3D%274%27%20rx%3D%271%27%20fill%3D%27%230d2466%27/%3E%3Cellipse%20cx%3D%2775%27%20cy%3D%2716.5%27%20rx%3D%274.6%27%20ry%3D%276.5%27%20fill%3D%27%23ffffff%27/%3E%3Cellipse%20cx%3D%2773.5%27%20cy%3D%2714.5%27%20rx%3D%271.3%27%20ry%3D%272%27%20fill%3D%27%23fff%27%20opacity%3D%27.6%27/%3E%3Crect%20x%3D%27102.5%27%20y%3D%278%27%20width%3D%275%27%20height%3D%274%27%20rx%3D%271%27%20fill%3D%27%230d2466%27/%3E%3Cellipse%20cx%3D%27105%27%20cy%3D%2716.5%27%20rx%3D%274.6%27%20ry%3D%276.5%27%20fill%3D%27%23ff3b4e%27/%3E%3Cellipse%20cx%3D%27103.5%27%20cy%3D%2714.5%27%20rx%3D%271.3%27%20ry%3D%272%27%20fill%3D%27%23fff%27%20opacity%3D%27.6%27/%3E%3C/svg%3E") repeat-x;animation:tw 1.6s steps(1) infinite}
+@keyframes tw{50%{opacity:0}}
+.snow i{position:absolute;top:-10px;border-radius:50%;background:#fff;opacity:.85;animation:fall linear infinite}
+@keyframes fall{to{transform:translate(var(--dx),480px)}}
+.top{padding-top:16px}
+
+header::after{content:"";position:absolute;left:0;right:0;bottom:0;height:16px;background:repeating-linear-gradient(90deg,#e0243f 0 18px,#fff 18px 36px);opacity:.95}
+.deco{position:absolute;inset:0;pointer-events:none}
+.deco svg{position:absolute;fill:#fff}
+.wrap{max-width:560px;margin:0 auto}
+.top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.top h1{font-size:22px;margin:0;font-weight:600}
+.ghost{background:rgba(255,255,255,.25);color:#fff;padding:8px 16px;font-size:15px}
+.lbl{font-size:16px;font-weight:700;margin:18px 0 0}
+.big{font-size:clamp(52px,16vw,72px);font-weight:700;line-height:1.05;margin:2px 0 4px;text-shadow:0 3px 0 rgba(10,25,80,.25)}
+.bar{position:relative;height:16px;background:rgba(255,255,255,.35);border-radius:99px;margin:18px 0 10px}
+.bar i{display:block;position:relative;height:100%;background:#fff;border-radius:99px;transition:width .5s}
+.bar i::after{content:"";position:absolute;right:-12px;top:50%;width:26px;height:26px;transform:translateY(-50%);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='12' fill='%23fff'/%3E%3Cpath transform='translate(4.2 4) scale(.65)' d='M12 2l2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 17l-6.1 3.4 1.5-6.8L2.2 9l6.9-.7z' fill='%23e0243f'/%3E%3C/svg%3E") center/contain no-repeat;filter:drop-shadow(0 2px 3px rgba(10,25,80,.35))}
+.row{display:flex;justify-content:space-between;font-size:15px;font-weight:700;gap:10px;flex-wrap:wrap}
+.today{position:relative;margin-top:0;background:#fff;color:#14213d;border-radius:24px;padding:14px 18px;display:flex;justify-content:space-between;align-items:center;gap:10px;box-shadow:0 10px 24px rgba(10,30,90,.28)}
+.today b{font-size:30px;font-weight:700;color:#e0243f}
+.today small{display:block;color:#5b6b8c;font-size:13px;font-weight:700}
+</style>
+<header>
+ <div class="lights" aria-hidden="true"></div>
+ <div class="deco snow" id="snow" aria-hidden="true"></div>
+ <div class="deco" aria-hidden="true">
+  <svg style="top:14%;right:6%;width:26px;opacity:.55" viewBox="0 0 24 24"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg>
+  <svg style="top:42%;right:16%;width:14px;opacity:.45" viewBox="0 0 24 24"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg>
+  <svg style="top:9%;left:46%;width:18px;opacity:.3" viewBox="0 0 24 24"><path d="M12 2l2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 17l-6.1 3.4 1.5-6.8L2.2 9l6.9-.7z"/></svg>
+  <svg style="bottom:10%;left:4%;width:18px;opacity:.35" viewBox="0 0 24 24"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg>
+ </div>
+ <div class="wrap">
+  <div class="top"><h1 id="hello">Hi</h1><button class="ghost" id="bSet" aria-label="Settings">Settings</button></div>
+  <p class="lbl">You have left</p>
+  <div class="big" id="left">$0</div>
+  <div class="bar"><i id="fill" style="width:100%"></i></div>
+  <div class="row"><span id="spent">Spent $0</span><span id="total">of $0</span></div>
+  <svg class="sky" viewBox="0 0 400 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true"><path d="M18 148V141H112V148M26 141V114H104V141M22 114H108V105H22ZM32 116V141M38 116V141M44 116V141M50 116V141M56 116V141M62 116V141M68 116V141M74 116V141M80 116V141M86 116V141M92 116V141M98 116V141M120 148V136H160V148M126 136V130H154V136M194 148L196.5 42L200 32L203.5 42L206 148M196.5 42H203.5M222 148V138Q228 128 236 138V148M240 148V140H258V148M268 148V122H392V148M268 122H392M276 126V148M284 126V148M292 126V148M300 126V148M360 126V148M368 126V148M376 126V148M384 126V148M310 122V110H350V122M306 110L330 99L354 110ZM314 112V122M322 112V122M330 112V122M338 112V122M346 112V122M312 99V86H348V99M310 86H350M316 88V98M323 88V98M330 88V98M337 88V98M344 88V98M314 86Q314 58 330 53Q346 58 346 86M327 53V44H333V53M330 44V36"/></svg>
+  <div class="today"><div><small id="todayLbl">You can spend today</small><b id="perDay">$0</b></div><div style="text-align:right"><small style="white-space:nowrap">Spent today</small><b id="todaySpent" style="font-size:20px">$0</b></div></div>
+ </div>
+</header>
+
+<style>
+main{padding:20px max(16px,env(safe-area-inset-right)) calc(40px + env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left))}
+.add,section{background:var(--card);border-radius:28px;padding:18px;box-shadow:0 6px 22px light-dark(rgba(30,70,180,.10),rgba(0,0,0,.3))}
+.add h2,section h2{font-size:22px;font-weight:600;margin:0 0 12px;color:var(--deep)}
+.amt{font-size:36px;font-weight:700;min-height:70px;text-align:center;background:var(--soft);border-color:transparent;color:var(--deep)}
+.amt::placeholder{color:light-dark(#9fb2e6,#5b6b9c)}
+.cats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:14px 0}
+.cats button{background:var(--bg);border:2px solid var(--line);font-size:14px;padding:8px 4px;border-radius:20px;display:flex;flex-direction:column;align-items:center;gap:2px;min-height:68px;color:var(--ink)}
+.cats button svg{width:24px;height:24px;fill:var(--k)}
+.cats button[aria-pressed=true]{background:var(--k);border-color:var(--k);color:#fff}
+.cats button[aria-pressed=true] svg{fill:#fff}
+.main{width:100%;background:linear-gradient(90deg,#e0243f,#ff4a5f);color:#fff;font-size:19px;min-height:56px;margin-top:12px;box-shadow:0 6px 16px rgba(224,36,63,.35)}
+.main:active{transform:scale(.98)}
+.sec{background:var(--soft);color:var(--deep)}
+section{margin-top:18px}
+.day{font-size:14px;color:var(--mut);font-weight:800;margin:18px 0 4px;display:flex;justify-content:space-between;text-transform:none}
+.day:first-of-type{margin-top:4px}
+.it{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:2px dotted var(--line)}
+.it .c{width:44px;height:44px;border-radius:16px;display:grid;place-items:center;flex:none}
+.it .c svg{width:24px;height:24px;fill:#fff}
+.it .t{flex:1}.it .t b{display:block;font-weight:800}.it .t small{color:var(--mut);font-size:13px;font-weight:600}
+.it .m{font-weight:800;font-size:17px}.it .m.plus{color:var(--ok)}
+.it button{background:none;color:var(--mut);padding:8px;min-width:44px}
+.empty{color:var(--mut);text-align:center;padding:18px 0;font-weight:700}
+.cbars div{display:grid;grid-template-columns:7em minmax(0,1fr) 4.8em;align-items:center;gap:10px;margin:10px 0;font-size:15px;font-weight:700}
+.cbars span:nth-child(2){height:14px;border-radius:99px;background:var(--soft);overflow:hidden}
+.cbars i{display:block;height:100%;border-radius:99px}
+.cbars span:last-child{text-align:right;font-weight:800}
+.btns{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}.btns button{flex:1}
+.note{font-size:13px;color:var(--mut);margin-top:10px}
+</style>
+<main class="wrap">
+ <div class="add">
+  <h2 id="addTitle">New expense</h2>
+  <input class="amt" id="amt" type="text" inputmode="decimal" placeholder="$0.00" aria-label="Amount in dollars">
+  <div class="cats" id="cats"></div>
+  <input id="note" type="text" placeholder="What did you buy? (optional)" maxlength="60" aria-label="Note">
+  <button class="main" id="bAdd">Add expense</button>
+  <div class="btns"><button class="sec" id="bIncome">I got extra money</button></div>
+ </div>
+
+ <section>
+  <h2>Where it goes</h2>
+  <div class="cbars" id="cbars"></div>
+ </section>
+
+ <section>
+  <h2>My spending</h2>
+  <div id="list"></div>
+  <div class="btns"><button class="sec" id="bCopy">Copy summary for Papi</button></div>
+  <p class="note" id="copied"></p>
+ </section>
+</main>
+
+<style>
+dialog{border:0;border-radius:30px;padding:22px;width:min(92vw,440px);background:var(--bg);color:var(--ink)}
+dialog::backdrop{background:rgba(10,25,80,.4);backdrop-filter:blur(3px)}
+dialog h2{margin:0 0 6px;font-size:26px;font-weight:600;color:var(--deep)}
+dialog label{display:block;font-size:14px;color:var(--mut);font-weight:800;margin:12px 0 4px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+.danger{background:none;color:var(--red);width:100%;margin-top:8px}
+.toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom));transform:translateX(-50%);background:#14213d;color:#fff;border-radius:999px;font-weight:700;padding:8px 8px 8px 16px;display:flex;gap:12px;align-items:center;box-shadow:0 6px 24px rgba(0,0,0,.25);max-width:92vw}
+.toast button{background:#fff;color:#14213d;min-height:36px;padding:6px 12px}
+</style>
+<dialog id="dSet">
+ <form method="dialog" id="fSet">
+  <h2 id="setTitle">Your trip</h2>
+  <p class="note" style="margin:0">Add your name and how much money you have. You can change it any time.</p>
+  <label for="sName">Your name</label><input id="sName" type="text" maxlength="20" required>
+  <label for="sBudget">Total budget in dollars</label><input id="sBudget" type="text" inputmode="decimal" required>
+  <div class="two">
+   <div><label for="sFrom">First day</label><input id="sFrom" type="date" required></div>
+   <div><label for="sTo">Last day</label><input id="sTo" type="date" required></div>
+  </div>
+  <button class="main" id="bSave" value="ok">Save</button>
+  <button class="danger" type="button" id="bReset">Delete everything and start over</button>
+ </form>
+</dialog>
+
+<dialog id="dInc">
+ <form method="dialog" id="fInc">
+  <h2>Extra money</h2>
+  <p class="note" style="margin:0">A gift, money someone gave you… It gets added to what you have left.</p>
+  <label for="iAmt">Amount in dollars</label><input id="iAmt" type="text" inputmode="decimal">
+  <label for="iNote">From who or what for</label><input id="iNote" type="text" maxlength="40">
+  <div class="btns"><button class="sec" type="button" id="iCancel">Cancel</button><button class="main" style="margin:0" id="iOk">Add</button></div>
+ </form>
+</dialog>
+
+<dialog id="dConf">
+ <h2 id="cTitle">Are you sure?</h2><p id="cText" class="note"></p>
+ <div class="btns"><button class="sec" id="cNo">No</button><button class="main" style="margin:0" id="cYes">Yes</button></div>
+</dialog>
+
+<div class="toast hide" id="toast" role="status"><span id="tMsg"></span><button id="tUndo">Undo</button></div>
+
+<script>
+{
+const KEY='gastosDC.v1';
+const IC={
+ comida:'<path d="M12 3c-4 0-7 2.2-7 5h14c0-2.8-3-5-7-5zM4 10h16a1 1 0 010 2H4a1 1 0 010-2zm1 4h14c0 2.8-2.7 5-6 5h-2c-3.3 0-6-2.2-6-5z"/>',
+ tiendas:'<path d="M7 7a5 5 0 0110 0h2.2a1 1 0 011 .9l1.2 12A1 1 0 0120.4 21H3.6a1 1 0 01-1-1.1l1.2-12a1 1 0 011-.9H7zm2 0h6a3 3 0 00-6 0z"/>',
+ transporte:'<path d="M6 3h12a3 3 0 013 3v10a2 2 0 01-1 1.7V20a1 1 0 01-1 1h-1a1 1 0 01-1-1v-2H7v2a1 1 0 01-1 1H5a1 1 0 01-1-1v-2.3A2 2 0 013 16V6a3 3 0 013-3zm-1 4v5h14V7H5zm2 7.5a1.5 1.5 0 100 .01zm10 0a1.5 1.5 0 100 .01z"/>',
+ ocio:'<path d="M12 2l2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 17l-6.1 3.4 1.5-6.8L2.2 9l6.9-.7z"/>',
+ regalos:'<path d="M8.5 3c1.4 0 2.7.9 3.5 2.2C12.8 3.9 14.1 3 15.5 3a2.5 2.5 0 012.2 3.8H20a1 1 0 011 1V10a1 1 0 01-1 1H4a1 1 0 01-1-1V7.8a1 1 0 011-1h2.3A2.5 2.5 0 018.5 3zM4 12.5h7V21H5a1 1 0 01-1-1v-7.5zm9 0h7V20a1 1 0 01-1 1h-6v-8.5z"/>',
+ otros:'<path d="M12 21l-1.4-1.3C5.4 15 2 12 2 8.3 2 5.3 4.4 3 7.4 3c1.7 0 3.4.8 4.6 2.1C13.2 3.8 14.9 3 16.6 3 19.6 3 22 5.3 22 8.3c0 3.7-3.4 6.7-8.6 11.4z"/>',
+ extra:'<path d="M11 5a1 1 0 012 0v6h6a1 1 0 010 2h-6v6a1 1 0 01-2 0v-6H5a1 1 0 010-2h6z"/>'};
+const svg=k=>`<svg viewBox="0 0 24 24" aria-hidden="true">${IC[k]||IC.otros}</svg>`;
+const CATS=[
+ {id:'comida',n:'Food',c:'#ff7a45'},
+ {id:'tiendas',n:'Shopping',c:'#e0243f'},
+ {id:'transporte',n:'Transport',c:'#2f6fe0'},
+ {id:'ocio',n:'Fun',c:'#7b5cff'},
+ {id:'regalos',n:'Gifts',c:'#1fb88a'},
+ {id:'otros',n:'Other',c:'#5b6b8c'}];
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const num=s=>{const v=parseFloat(String(s||'').replace(/[^\d.,]/g,'').replace(',','.'));return isFinite(v)?v:0};
+const usd=v=>(v<0?'-':'')+'$'+Math.abs(v).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
+const pad=n=>String(n).padStart(2,'0');
+const ymd=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
+const parseD=s=>{const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
+const dayName=s=>parseD(s).toLocaleDateString('en-US',{weekday:'long',day:'numeric',month:'long'});
+const time=ts=>new Date(ts).toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit'}).replace('AM','a.m.').replace('PM','p.m.');
+
+let S=null;
+try{S=JSON.parse(localStorage.getItem(KEY))}catch(e){}
+if(!S)S={name:'',budget:0,from:'2026-12-22',to:'2026-12-29',items:[]};
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+
+let cat='comida';
+$('cats').innerHTML=CATS.map(c=>`<button type="button" data-c="${c.id}" aria-pressed="${c.id===cat}" style="--k:${c.c}">${svg(c.id)}${c.n}</button>`).join('');
+$('cats').onclick=e=>{const b=e.target.closest('button');if(!b)return;cat=b.dataset.c;for(const x of $('cats').children)x.setAttribute('aria-pressed',x===b)};
+
+function render(){
+ const spent=S.items.filter(i=>i.t==='g').reduce((a,i)=>a+i.a,0);
+ const extra=S.items.filter(i=>i.t==='i').reduce((a,i)=>a+i.a,0);
+ const total=S.budget+extra, left=total-spent;
+ const today=ymd(new Date());
+ const start=parseD(S.from), end=parseD(S.to), now=parseD(today);
+ let days;
+ if(now<start)days=Math.round((end-start)/864e5)+1;
+ else if(now>end)days=0;
+ else days=Math.round((end-now)/864e5)+1;
+ const todaySpent=S.items.filter(i=>i.t==='g'&&i.d===today).reduce((a,i)=>a+i.a,0);
+ // per day: what's left plus what was already spent today, split over remaining days
+ const per=days>0?Math.max(0,(left+todaySpent)/days-todaySpent):0;
+
+ const md=today.slice(5),greet=md==='12-24'?'Happy Christmas Eve':md==='12-25'?'Merry Christmas':'Hi';
+ $('hello').textContent=greet+(S.name?', '+S.name:'')+(greet==='Hi'?'':'!');
+ $('left').textContent=usd(left);
+ $('fill').style.width=Math.max(0,Math.min(100,total?left/total*100:0))+'%';
+ $('spent').textContent='Spent '+usd(spent);
+ $('total').textContent='of '+usd(total);
+ $('todaySpent').textContent=usd(todaySpent);
+ if(now<start){$('todayLbl').textContent='You can spend per day';$('perDay').textContent=usd(days?left/days:0)}
+ else if(days===0){$('todayLbl').textContent='The trip is over';$('perDay').textContent=usd(left)}
+ else if(per<=0&&days>1&&left>0){$('todayLbl').textContent='Today’s share is used up. From tomorrow, per day';$('perDay').textContent=usd(left/(days-1))}
+ else{$('todayLbl').textContent=days===1?'You can spend today (last day)':'You can spend today ('+days+' days to go)';$('perDay').textContent=usd(per)}
+ $('perDay').style.color=left<0?'#e0243f':'';
+
+
+ const by=CATS.map(c=>({...c,v:S.items.filter(i=>i.t==='g'&&i.c===c.id).reduce((a,i)=>a+i.a,0)})).filter(c=>c.v>0).sort((a,b)=>b.v-a.v);
+ const mx=Math.max(...by.map(c=>c.v),1);
+ $('cbars').innerHTML=by.length?by.map(c=>`<div><span>${c.n}</span><span><i style="width:${c.v/mx*100}%;background:${c.c}"></i></span><span>${usd(c.v)}</span></div>`).join(''):'<p class="empty">Nothing spent yet.</p>';
+
+ const groups={};
+ [...S.items].sort((a,b)=>b.ts-a.ts).forEach(i=>(groups[i.d]=groups[i.d]||[]).push(i));
+ const keys=Object.keys(groups).sort().reverse();
+ $('list').innerHTML=keys.length?keys.map(d=>{
+  const g=groups[d], sum=g.filter(i=>i.t==='g').reduce((a,i)=>a+i.a,0);
+  return `<div class="day"><span>${d===today?'Today':esc(dayName(d))}</span><span>${usd(sum)}</span></div>`+g.map(i=>{
+   const c=CATS.find(x=>x.id===i.c)||{n:'Extra',c:'#1fb88a'};
+   return `<div class="it"><span class="c" style="background:${c.c}">${svg(i.t==='i'?'extra':i.c)}</span><span class="t"><b>${esc(i.n||c.n)}</b><small>${i.t==='i'?'Extra money':esc(c.n)} · ${time(i.ts)}</small></span><span class="m ${i.t==='i'?'plus':''}">${i.t==='i'?'+':''}${usd(i.a)}</span><button data-del="${i.ts}" aria-label="Borrar">✕</button></div>`}).join('')}).join('')
+ :'<p class="empty">Your expenses will show up here.</p>';
+}
+
+let undo=null,tTimer;
+function toast(msg,undoFn){
+ undo=undoFn;$('tMsg').textContent=msg;$('tUndo').classList.toggle('hide',!undoFn);
+ $('toast').classList.remove('hide');clearTimeout(tTimer);tTimer=setTimeout(()=>$('toast').classList.add('hide'),4500);
+}
+$('tUndo').onclick=()=>{if(undo)undo();$('toast').classList.add('hide')};
+
+$('bAdd').onclick=()=>{
+ let a=num($('amt').value);
+ if(!a){$('amt').focus();return}
+ const it={t:'g',a,c:cat,n:$('note').value.trim(),ts:Date.now(),d:ymd(new Date())};
+ S.items.push(it);save();render();
+ $('amt').value='';$('note').value='';$('amt').blur();$('note').blur();
+ toast('Added '+usd(a),()=>{S.items=S.items.filter(x=>x!==it);save();render()});
+};
+$('amt').addEventListener('keydown',e=>{if(e.key==='Enter')$('bAdd').click()});
+
+$('list').onclick=e=>{
+ const b=e.target.closest('[data-del]');if(!b)return;
+ const ts=+b.dataset.del, it=S.items.find(i=>i.ts===ts);if(!it)return;
+ S.items=S.items.filter(i=>i!==it);save();render();
+ toast('Deleted '+usd(it.a),()=>{S.items.push(it);save();render()});
+};
+
+function openSet(){
+ $('sName').value=S.name;$('sBudget').value=S.budget||'';$('sFrom').value=S.from;$('sTo').value=S.to;
+ $('bReset').classList.toggle('hide',!S.name);
+ $('dSet').showModal();
+}
+$('bSet').onclick=openSet;
+$('fSet').onsubmit=e=>{
+ const b=num($('sBudget').value);
+ if(!$('sName').value.trim()||!b||!$('sFrom').value||!$('sTo').value){e.preventDefault();return}
+ S.name=$('sName').value.trim();S.budget=b;S.from=$('sFrom').value;S.to=$('sTo').value<$('sFrom').value?$('sFrom').value:$('sTo').value;
+ save();render();
+};
+$('dSet').addEventListener('cancel',e=>{if(!S.name)e.preventDefault()});
+
+function confirmBox(title,text,yes){
+ $('cTitle').textContent=title;$('cText').textContent=text;$('dConf').showModal();
+ $('cYes').onclick=()=>{$('dConf').close();yes()};$('cNo').onclick=()=>$('dConf').close();
+}
+$('bReset').onclick=()=>confirmBox('Delete everything?','Your budget and all your expenses will be deleted. This can’t be undone.',()=>{S={name:'',budget:0,from:'2026-12-22',to:'2026-12-29',items:[]};save();render();$('dSet').close();openSet()});
+
+$('bIncome').onclick=()=>{$('iAmt').value='';$('iNote').value='';$('dInc').showModal()};
+$('iCancel').onclick=()=>$('dInc').close();
+$('fInc').onsubmit=e=>{
+ const a=num($('iAmt').value);if(!a){e.preventDefault();return}
+ S.items.push({t:'i',a,c:'extra',n:$('iNote').value.trim()||'Extra money',ts:Date.now(),d:ymd(new Date())});save();render();
+};
+
+$('bCopy').onclick=async()=>{
+ const spent=S.items.filter(i=>i.t==='g').reduce((a,i)=>a+i.a,0);
+ const extra=S.items.filter(i=>i.t==='i').reduce((a,i)=>a+i.a,0);
+ const lines=[`${S.name?S.name+'’s':'My'} DC spending`,`Budget ${usd(S.budget)}${extra?' + extra '+usd(extra):''}`,`Spent ${usd(spent)}`,`Left ${usd(S.budget+extra-spent)}`,''];
+ CATS.forEach(c=>{const v=S.items.filter(i=>i.t==='g'&&i.c===c.id).reduce((a,i)=>a+i.a,0);if(v)lines.push(`${c.n}: ${usd(v)}`)});
+ const txt=lines.join('\n');
+ try{await navigator.clipboard.writeText(txt);$('copied').textContent='Copied! Paste it in WhatsApp.'}
+ catch(e){$('copied').textContent=txt}
+};
+
+$('snow').innerHTML=Array.from({length:22},()=>{const z=2+Math.random()*4;return `<i style="left:${Math.random()*100}%;width:${z}px;height:${z}px;--dx:${(Math.random()*40-20).toFixed(0)}px;animation-duration:${(6+Math.random()*8).toFixed(1)}s;animation-delay:-${(Math.random()*14).toFixed(1)}s;opacity:${(.5+Math.random()*.5).toFixed(2)}"></i>`}).join('');
+render();
+if(!S.name)openSet();
+}
+</script>
+</body>
+</html>
